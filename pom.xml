@@ -10,10 +10,11 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.5.9</version>
+        <version>2.7.9</version>
+        <relativePath/>
     </parent>
     <properties>
-        <java.version>21</java.version>
+        <java.version>17</java.version>
     </properties>
     <dependencies>
         <dependency>
@@ -42,7 +43,7 @@
                 <version>2.9.3</version>
                 <configuration>
                     <outputFormat>json</outputFormat>
-                    <outputName>bom</outputName>
+                    <outputName>sbom</outputName>
                     <outputDirectory>${project.build.directory}</outputDirectory>
                 </configuration>
                 <executions>

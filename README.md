@@ -3,8 +3,8 @@
 A small Spring Boot application for secure software supply-chain practices on OpenShift.
 
 ## Technology
-- Java 21
-- Spring Boot 3.5.9
+- Java 17
+- Spring Boot 2.7.9
 - Maven
 - JUnit 5
 
